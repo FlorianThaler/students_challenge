@@ -73,9 +73,6 @@ class DataGenerator:
                            'i1': cell_index_array[:, 0],
                            'i2': cell_index_array[:, 1]})
 
-            # ### debugging ...
-            # cell_counts = DataGenerator.cell_counts_from_categorised_data(x1_bins, x2_bins, df)
-
         return df
 
     @staticmethod

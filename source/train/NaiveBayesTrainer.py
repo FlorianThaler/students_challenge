@@ -29,7 +29,7 @@ class NaiveBayesClassifier:
     def predict(self, x: np.ndarray) -> Optional[str]:
         key_max_log_prob = None
         if self._training_result:
-            logging.info('make prediction')
+            logging.debug('make prediction')
             cell_index = DataGenerator.get_cell_index(x, self._x1_bins, self._x2_bins)
             x_encoded = DataGenerator.encode_data_sample(cell_index[0], cell_index[1],
                                                          len(self._x1_bins) - 1, len(self._x2_bins) - 1)
@@ -56,7 +56,7 @@ class NaiveBayesClassifier:
 class NaiveBayesTrainer:
     @staticmethod
     def additive_smoothing(absolute_frequency: int, tot_num_events, num_features: int, pseudocount: float = 1) -> float:
-        logging.info('apply additive smoothing')
+        logging.debug('apply additive smoothing')
         return (absolute_frequency + pseudocount) / (tot_num_events + pseudocount * num_features)
 
     @staticmethod

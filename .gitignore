@@ -1,0 +1,25 @@
+# generated figures
+output/
+
+# Python
+__pycache__/
+*.pyc
+.venv*/
+venv*/
+
+# editors / local
+.idea/
+trash/
+*.swp
+*~
+
+# LaTeX build artefacts (docs/main.pdf is tracked and NOT ignored)
+docs/*.aux
+docs/*.log
+docs/*.out
+docs/*.toc
+docs/*.bbl
+docs/*.blg
+docs/*.synctex.gz
+docs/*.fls
+docs/*.fdb_latexmk
